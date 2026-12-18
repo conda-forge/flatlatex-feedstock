@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: flatlatex
-  version: "1.0.2"
+  version: "1.1.1"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/flatlatex-${{ version }}.tar.gz
-  sha256: 864b76b495f4fb476edb1e07b6e546add110271afa71d6bc6ee82d930b89bd24
+  sha256: 80720633d41a67dd570b8ebfb406a044afba8fc3cf0c9c29e73aa1e27dcbbe58
 
 build:
   number: 0
